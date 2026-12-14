@@ -1,0 +1,170 @@
+/* =====================
+   CSS RESET & ROOT VARIABLES
+   ===================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #05070a;
+  --background-card: #16181c;
+  --border-color: #2a2d33;
+  --text-primary: #ffffff;
+  --text-secondary: #d0d4da;
+  --font-main: 'Figtree', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--primary-color);
+  background-image: radial-gradient(ellipse at 50% 40%, #0f1a2b 0%, #05070a 70%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  line-height: 1.6;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================
+   HERO SECTION
+   ===================== */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-name {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-main);
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  padding: 0px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-name:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.hero-description {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* =====================
+   SOCIAL ICONS
+   ===================== */
+
+.hero-socials {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.social-button {
+  font-size: 2rem;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.social-button:hover {
+  color: var(--text-primary);
+}
+
+/* =====================
+   ABOUT ME POPUP
+   ===================== */
+
+.about-box {
+  width: 90%;
+  max-width: 680px;
+  margin: auto;
+  padding: 30px 35px;
+  background-color: var(--background-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+}
+
+.about-box::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.about-box h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.about-box p {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.about-box a {
+  text-decoration: underline;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  border-radius: 3px;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.close-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =====================
+   SMALL SCREENS
+   ===================== */
+
+@media (max-width: 600px) {
+  .hero-name {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1.1rem;
+  }
+}
+
+/* =====================
+   SMALL SCREENS
+   ===================== */
+
+   .notes {
+    position: fixed;
+    bottom: 20px;
+    left: 25px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    opacity: 0.6;
+   }
